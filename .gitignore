@@ -1,0 +1,7 @@
+credentials.json
+token.pickle
+*.csv
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
